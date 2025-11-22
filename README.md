@@ -4,6 +4,12 @@ This app supports **text, images, and audio inputs** with streaming responses an
 
 ---
 
+_Note_ : 
+- _To use and implement Local Models, please ensure you have `Ollama` **installed** and **running** in your machine. Download necessary **LLMs** from Ollama. Download Ollama from [https://ollama.com/download]_
+- _To use and run Gemini LLMs, ensure you have free `API` key. Get Your Free API key from [https://aistudio.google.com/api-keys]_
+
+---
+
 ## 🚀 Features
 
 ### 🧠 1. Multi-Model Support
@@ -58,8 +64,8 @@ This app supports **text, images, and audio inputs** with streaming responses an
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/multimodal-ai-assistant.git
-cd multimodal-ai-assistant
+git clone https://github.com/Yashuu05/Multimodel-AI-APP.git
+cd Multimodel-AI-APP
 ```
 
 ### 2. Create Virtual Environment
@@ -85,7 +91,6 @@ ELEVENLABS_API_KEY=your_elevenlabs_api_key_here
 ```
 
 > **Never push your `.env` to GitHub.**  
-It is already included in `.gitignore`.
 
 ---
 
@@ -156,7 +161,14 @@ This project is open-source and free to use.
 - Streamlit for the interactive UI  
 
 ---
+## Resources
+- Ollama Docs : [https://docs.ollama.com/]
+- Ollama : [https://ollama.com/search]
+- Streamlit : [https://docs.streamlit.io/]
+- Gemini API Docs: [https://ai.google.dev/gemini-api/docs/quickstart]
+- Google AI Studio : [https://aistudio.google.com/]
 
+---
 ## 🔥 Author
-**Yashuu** – Computer Engineering Student  
-Passionate about AI, ML, and building real-world software that actually *works*.  
+**Yash** – Computer Engineering Student  
+- Passionate about AI, ML, and building real-world software that actually *works*.  
