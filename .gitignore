@@ -1,0 +1,68 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.env
+*.venv
+.env/
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit artifacts
+.streamlit/
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# Logs
+*.log
+
+# Byte-compiled / cache
+*.temp
+*.cache/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Uploaded user files
+uploads/
+tmp/
+temp/
+
+# API Keys & Sensitive Files
+gemini_api_key.txt
+elevenlabs_api_key.txt
+secrets.json
+*.key
+*.token
+apikey/
+keys/
+credentials/
+.env
+
+# IDE & Tooling
+.vscode/
+.idea/
+*.iml
+
+# Audio, Images, and temporary test files
+*.mp3
+*.wav
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# Build artifacts
+dist/
+build/
